@@ -1,7 +1,7 @@
 ﻿using Microsoft.EntityFrameworkCore;
 using System.Collections.Generic;
 using System.Reflection.Emit;
-using UserServer.Models;
+using UserServer;
 
 namespace UserServer.Data
 {
