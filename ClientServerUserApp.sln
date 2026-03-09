@@ -5,6 +5,8 @@ VisualStudioVersion = 17.14.36908.2 d17.14
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UserServer", "UserServer\UserServer.csproj", "{4716596F-1F8A-4635-923C-7EAF12C646A3}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UserClient", "UserClient\UserClient.csproj", "{DFC5A844-D416-4DC2-AFF4-CC9984FE3529}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -15,6 +17,10 @@ Global
 		{4716596F-1F8A-4635-923C-7EAF12C646A3}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{4716596F-1F8A-4635-923C-7EAF12C646A3}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{4716596F-1F8A-4635-923C-7EAF12C646A3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DFC5A844-D416-4DC2-AFF4-CC9984FE3529}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DFC5A844-D416-4DC2-AFF4-CC9984FE3529}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DFC5A844-D416-4DC2-AFF4-CC9984FE3529}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DFC5A844-D416-4DC2-AFF4-CC9984FE3529}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

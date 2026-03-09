@@ -1,24 +1,37 @@
+﻿using Microsoft.EntityFrameworkCore;
+using UserServer.Data;
+
 var builder = WebApplication.CreateBuilder(args);
 
-// Add services to the container.
+// Добавляем контекст базы данных
+builder.Services.AddDbContext<AppDbContext>();
 
 builder.Services.AddControllers();
-// Learn more about configuring Swagger/OpenAPI at https://aka.ms/aspnetcore/swashbuckle
-builder.Services.AddEndpointsApiExplorer();
-builder.Services.AddSwaggerGen();
+
+// Настройка CORS для доступа клиента с другого порта
+builder.Services.AddCors(options =>
+{
+    options.AddPolicy("AllowClient",
+        policy =>
+        {
+            policy.WithOrigins("http://localhost:5001") // адрес клиента (Windows Forms)
+                  .AllowAnyHeader()
+                  .AllowAnyMethod();
+        });
+});
 
 var app = builder.Build();
 
-// Configure the HTTP request pipeline.
-if (app.Environment.IsDevelopment())
+// Применяем миграции и создаём БД при запуске
+using (var scope = app.Services.CreateScope())
 {
-    app.UseSwagger();
-    app.UseSwaggerUI();
+    var dbContext = scope.ServiceProvider.GetRequiredService<AppDbContext>();
+    dbContext.Database.EnsureCreated(); // создаёт БД, если её нет
 }
 
 app.UseHttpsRedirection();
 
-app.UseAuthorization();
+app.UseCors("AllowClient");
 
 app.MapControllers();
 
