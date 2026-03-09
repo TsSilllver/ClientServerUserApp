@@ -4,14 +4,14 @@ using System.Net.Http;
 using System.Text;
 using System.Threading.Tasks;
 using Newtonsoft.Json;
-using UserClient;
+using UserClient.Models;
 
 namespace UserClient.Services
 {
     public class UserService
     {
         private readonly HttpClient _httpClient;
-        private readonly string _baseUrl = "http://localhost:5000/api/users"; // проверь порт!
+        private readonly string _baseUrl = "http://localhost:5000/api/users"; // проверьте порт
 
         public UserService()
         {

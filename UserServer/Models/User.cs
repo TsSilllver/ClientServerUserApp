@@ -1,4 +1,4 @@
-﻿namespace UserClient
+﻿namespace UserServer.Models
 {
     public class User
     {

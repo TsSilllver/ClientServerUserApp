@@ -1,4 +1,6 @@
 ﻿using System.Windows;
+using UserClient.Models;
+using UserClient.Services;
 
 namespace UserClient
 {
